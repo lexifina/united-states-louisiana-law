@@ -1,0 +1,4 @@
+# Rule 2-4. Criminal Appeals, Written Assignments of Error, sanctions for failure to file timely
+
+
+As required by C.Cr.P. Art. 844, a written designation of the assignments of error to be urged on appeal in a criminal case shall be filed with this court on or before the date of the filing of appellant’s brief and shall include certification that a copy of the assignment has been provided to the trial judge. When filed with the appellant’s brief, the assignments of error will not be included in the page limitations as stated in URCA Rule 2-12.2(1). Failure to timely comply with the above rule shall result in rejection of the appellant’s brief as authorized by URCA – Second Circuit Supplemental Rule 2-5 and/or shall subject either or both the appellant and his counsel to sanctions as provided in C.Cr.P. Art. 844(C).Amended and Adopted by Court Conference Sep 16, 1999 – Filed Sep 16, 1999. Promulgated in accordance with URCA Rule 1-1 and Effective – Sep 27, 1999
