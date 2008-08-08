@@ -1,0 +1,4 @@
+# Rule 2-7. Criminal Certificate of Service – Defense and Pro Se Briefs
+
+
+All criminal defense briefs filed with this court shall contain a Certificate of Service, properly setting forth service has been made upon opposing counsel and the defendant showing how and when such service was accomplished. All pro se filings with this court shall contain a Certificate of Service indicating that service has been made on current counsel of record for the defendant, if any, and counsel for the State showing how and when such service was accomplished. Any filings submitted without the proper certificate of service may be rejected by the clerk of court and returned to the filing party (Rule 2-5)Adopted by Court Conference Apr 23, 2008. Filed with the Clerk of Court Apr 23, 2008. Promulgated May 2, 2008, Effective May 1, 2008. Amended by Court Conference Aug 7, 2008. Filed Aug 8, 2008. Promulgated Aug 8, 2008
