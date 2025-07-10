@@ -1,0 +1,4 @@
+# Rule 9.1. UNTIMELY REQUESTS FOR ORAL ARGUMENTS
+
+
+Requests for oral argument should be made pursuant to U.R.C.A. Rule 2- 11.4. However, a party requesting oral argument after 30 days of the filing of the appeal record shall make their request by filing a motion with the court, prior to the docketing of the appeal. The motion for untimely request for oral argument shall state the reason for the delayed request and include a statement that no parties have an objection to the request. Any motion for an untimely request for oral argument after the matter has been docketed will be denied absent extraordinary circumstances. The court retains its authority to order oral argument in any case pursuant to U.R.C.A. 2-11.8. Adopted by Administrative Court Conference ofJuly 10, 2025 Promulgated in Compliance with URCA Rule 1-1 July 10, 2025, effective July 10, 2025
