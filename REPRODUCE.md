@@ -152,3 +152,7 @@ The historical appendix contains 64 complete enrolled acts of the 1999 Regular S
 ## Historical session-law appendix
 
 The historical appendix contains 22 complete enrolled acts of the 2000 Regular Session. Each record is identified by its official document URL and SHA-256 in data/versions.json; data/history-2000-sessions.json identifies the appendix input and its exclusions. The source text was independently extracted with PyMuPDF and pypdf, requiring equality of every character after whitespace normalization, and parsed twice with identical results. The original corpus checksum applies to the preceding consolidated-code records.
+
+## Historical session-law appendix
+
+The historical appendix contains 10 complete enrolled acts of the 2000 First and Second Extraordinary Sessions. Each record is identified by its official document URL and SHA-256 in data/versions.json; data/history-2000-extraordinary-sessions.json identifies the appendix input and its exclusions. The source text was independently extracted with PyMuPDF and pypdf, requiring equality of every character after whitespace normalization, and parsed twice with identical results. The original corpus checksum applies to the preceding consolidated-code records.
