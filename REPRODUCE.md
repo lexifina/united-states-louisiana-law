@@ -180,3 +180,7 @@ The historical appendix contains 51 complete enrolled acts of the 2003 Regular S
 ## Historical session-law appendix
 
 The historical appendix contains 41 complete enrolled acts of the 2004 Regular Session. Each record is identified by its official document URL and SHA-256 in data/versions.json; data/history-2004-sessions.json identifies the appendix input and its exclusions. The source text was independently extracted with PyMuPDF and pypdf, requiring equality of every character after whitespace normalization, and parsed twice with identical results. The original corpus checksum applies to the preceding consolidated-code records.
+
+## Historical session-law appendix
+
+The historical appendix contains 26 complete enrolled acts of the 2005 Regular Session. Each record is identified by its official document URL and SHA-256 in data/versions.json; data/history-2005-sessions.json identifies the appendix input and its exclusions. The source text was independently extracted with PyMuPDF and pypdf, requiring equality of every character after whitespace normalization, and parsed twice with identical results. The original corpus checksum applies to the preceding consolidated-code records.
